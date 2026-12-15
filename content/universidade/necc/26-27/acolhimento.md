@@ -47,3 +47,4 @@ Contactos para eles se aproximarem do NECC sempre que surgir alguma questão.
 - Jose Pedro
   Tele: 914 141 670
   email:pg63992@alunos.uminho.pt
+

@@ -171,8 +171,4 @@ int bitsUm(unsigned x){
 ## Links
 - [[1ano/2semestre/PI/fichas/Ficha3.pdf|Ficha3]]
 - [[1ano/2semestre/PI/fichas/Ficha3.pdf|Ficha4]]
--  [[pi tp 1]]
-- [[pi tp 2]]
-- [[pi tp 3]]
-- [[pi tp 4]]
 - [[pi tp 5]]

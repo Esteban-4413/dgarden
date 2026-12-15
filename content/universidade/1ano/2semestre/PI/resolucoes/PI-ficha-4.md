@@ -181,4 +181,4 @@ int main(){
 
 ## Links
 - [[universidade/1ano/2semestre/PI/fichas/Ficha4.pdf|Ficha4]]
-- [[pi tp 5]]
+- [[pi-tp-5]]
