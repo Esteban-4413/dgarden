@@ -14,6 +14,17 @@ Make yourself at home.
 ### Map of the Garden
 Here is a quick breakdown of how things are organized around here:
 
+#### Universidade
+My formal academic journey. Here you'll find notes on Mathematics, CS courses, and university projects.
+Esta colecção não deve ser usada como substituto às aulas e material disponibilizado pelos professores. A sua intenção é servir apenas como um complemento ao estudo.
+
+##### 1º ano
+
+|Semestre| Cadeiras|
+| --- | --- |
+| 1º Semestre | |
+| 2ª Semestre | |
+
 <div class="cards-grid">
 
 > [!navcard] Universidade
@@ -22,6 +33,7 @@ Here is a quick breakdown of how things are organized around here:
 > **My formal academic journey.** Here you'll find notes on Mathematics, CS courses, and university projects. 
 > <br>
 > *Esta colecção não deve ser usada como substituto às aulas e material disponibilizado pelos professores. A sua intenção é servir apenas como um complemento ao estudo.*
+
 
 > [!navcard] The Database
 > > [[db]]
