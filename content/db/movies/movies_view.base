@@ -1,0 +1,13 @@
+views:
+  - type: cards
+    name: view1
+    filters:
+      and:
+        - file.inFolder("db/movies")
+        - file.ext == "md"
+        - file.basename != "movies"
+        - not:
+            - file.name == "movies"
+            - file.name == "movies_view.base"
+    image: note.image
+    imageFit: contain

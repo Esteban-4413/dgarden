@@ -1,21 +1,14 @@
 views:
-  - type: table
-    name: Table
-    filters:
-      and:
-        - file.inFolder("db/books")
-    order:
-      - file.name
-      - file.basename
-      - year
-      - image
   - type: cards
     name: View
     filters:
       and:
         - file.inFolder("db/books")
+        - file.ext == "md"
+        - file.basename != "books"
         - not:
-            - file.name == "index"
+            - file.name == "books.md"
+            - file.inFolder("db/books/pdfs")
         - file.name != "book_view.base"
     order:
       - file.name

@@ -144,3 +144,10 @@ se $n= 0$, então $f_n$, não é injetiva nem subjetiva. Logo $f_0$ é homomorfi
 [[T7_Algebra.md]]
 [[T8_Algebra.md]]
 [[T9_Algebra.md]]
+
+
+$\frac{1}{2}$
+
+$\int_{a}^{b}x$
+
+$\nabla$

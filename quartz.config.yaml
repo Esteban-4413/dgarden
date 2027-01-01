@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle:  Azulejos
+  pageTitle: Azulejos
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -14,15 +14,14 @@ configuration:
     - .obsidian
     - docs
     - TaskNotes
-    - obsidian
-    - rabbit-hole/programming/rust/code-rust/challenges
+    - db/books/pdfs
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: "JetBrains Mono"
-      body: "JetBrains Mono"
-      code: "JetBrains Mono"
+      header: JetBrains Mono
+      body: JetBrains Mono
+      code: JetBrains Mono
     colors:
       lightMode:
         light: "#eff1f5"
@@ -32,7 +31,7 @@ configuration:
         dark: "#7287fd"
         secondary: "#1e66f5"
         tertiary: "#179299"
-        highlight: "rgba(30, 102, 245, 0.15)"
+        highlight: rgba(30, 102, 245, 0.15)
         textHighlight: "#df8e1d88"
       darkMode:
         light: "#1e1e2e"
@@ -42,7 +41,7 @@ configuration:
         dark: "#b4befe"
         secondary: "#89b4fa"
         tertiary: "#94e2d5"
-        highlight: "rgba(137, 180, 250, 0.15)"
+        highlight: rgba(137, 180, 250, 0.15)
         textHighlight: "#f9e2af88"
 plugins:
   - source: "@quartz-community/created-modified-date"
@@ -275,19 +274,16 @@ plugins:
       enableCheckbox: false
       enableObsidianUri: true
     order: 30
-  - source: github:quartz-community/syntax-highlighting
-    enabled: true
-    options:
-      theme:
-        light: github-light
-        dark: github-dark
-      keepBackground: false
-      clipboard: true
-      tokenClassification: true
-    order: 20
   - source: github:quartz-themes/default
     enabled: false
     options: {}
+    order: 50
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
     order: 50
 layout:
   groups:

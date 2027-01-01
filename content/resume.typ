@@ -74,8 +74,10 @@
 // It is specifically for lists directly inside the custom-title section.
 #custom-title("Skills")[
   #skills()[
-    - *Professional Skills:* Sales Expertise, Leadership, Conflict Resolution, Strategic Planning, Negotiation
+    - *Professional Skills:* Trabajar en equipo hola
     - *Personal Traits:* Hardworking, Jackhammer, Merciless, Insatiable
     - *Specialized Talents:* Karate (Black Belt), Jujitsu, Werewolf Hunting, Table Making
   ]
 ]
+
+
