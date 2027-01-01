@@ -15,6 +15,7 @@ configuration:
     - docs
     - TaskNotes
     - db/books/pdfs
+    - universidade/necc
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
