@@ -13,7 +13,7 @@ replit.nix
 quartz/cli/tui/dist/
 .turbo/
 
-content/TaskNotes/
+TaskNotes/
 content/rabbit-hole/programming/rust/code-rust/challenges/
 
 # Proyectos locales de C y materiales pesados
@@ -21,7 +21,9 @@ content/vault/universidade/1ano/2semestre/LPII/project/fase2LP2/
 content/vault/universidade/1ano/2semestre/LPII/project/fase3/patience/
 content/vault/universidade/1ano/2semestre/LPII/project/lpII/
 content/rabbit-hole/programming/rust/code-rust/challenges/
-content/universidade/2ano/1semestre/SCR/PLs/relatorios/ontent/vault/universidade/db/books/pdfs/
+content/universidade/2ano/1semestre/SCR/PLs/relatorios/
+content/universidade/necc/
+content/vault/books/pdfs/
 
 # Ignorar la papelera interna de Obsidian
 **/.trash/
